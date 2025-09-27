@@ -1,0 +1,8 @@
+﻿  Practica anul 1.cpp
+C:\Users\vladu\OneDrive\Desktop\anul 1\Practica anul 1\unit.h(432,31): warning C4244: 'return': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Practica%20anul%201.cpp')
+  
+C:\Users\vladu\OneDrive\Desktop\anul 1\Practica anul 1\unit.h(456,21): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'Practica%20anul%201.cpp')
+  
+  Practica anul 1.vcxproj -> C:\Users\vladu\OneDrive\Desktop\anul 1\Practica anul 1\x64\Debug\Practica anul 1.exe
